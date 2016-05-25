@@ -21,3 +21,9 @@
 * intramolecular NOEs of molecule A in solvent B
 * lots of other thermo properties to be identified (Bryce and Michael are working on this)
 * *maybe* enthalpy of fusion of neat liquid (pure solvent molar enthalpy in ThermoML)
+* log D
+
+
+# Physical properties from QM #
+
+We probably also need to think about how we would handle physical properties we might obtain from other, such as non-experimental, sources and whether they would fit into the same framework. For example, what if we have a bunch of QM data on, say, bond angles and we'd like to compute all the bond angles in our system to compare with such data? Would we be using `PropertyCalculator` to do this, or a different tool? 
