@@ -1,9 +1,11 @@
+#Physical properties from experiment
+
 ## Short term:
 * **mass density of neat liquid**
 * **mass density of binary mixture**
 * **enthalpy of mixing of binary mixture ("excess enthalpy" in ThermoML I believe)**
-* heat capacity of pure solution (could be intermediate term if that helps)
-* excess heat capacity of mixture (could be intermediate term if that helps)
+* (isobaric) heat capacity of pure solution (could be intermediate term if that helps)
+* excess (isobaric) heat capacity of mixture (could be intermediate term if that helps)
 
 **Boldface** for highest priority.
 
@@ -22,7 +24,6 @@
 * lots of other thermo properties to be identified (Bryce and Michael are working on this)
 * *maybe* enthalpy of fusion of neat liquid (pure solvent molar enthalpy in ThermoML)
 * log D
-
 
 # Physical properties from QM #
 
