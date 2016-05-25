@@ -12,8 +12,8 @@
 * speed of sound in binary mixture
 * solvation free energy of molecule A in liquid B or mixture of B and C (or activity coefficient of A in B or A in B and C)
 * derivative properties from solvation free energies:
-** log P between phases 
-** relative solubility (same solute, different solvents)
+* * log P between phases 
+* * relative solubility (same solute, different solvents)
 * dielectric constant (pure solution or binary mixture)
 * infinite dilution activity coefficient of molecule A in solvent B (or more generally, in specified mixture)
 
